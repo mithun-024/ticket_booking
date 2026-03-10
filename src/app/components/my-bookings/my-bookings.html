@@ -1,0 +1,10 @@
+<div class="my-bookings-container">
+  <h2>My Bookings</h2>
+  <mat-list>
+    <mat-list-item *ngFor="let booking of bookings$ | async">
+      <div mat-line>Booking ID: {{ booking.id }}</div>
+      <div mat-line>Seats: {{ getSeatIds(booking.seats) }}</div>
+      <div mat-line>Total Price: {{ booking.totalPrice | currency }}</div>
+    </mat-list-item>
+  </mat-list>
+</div>

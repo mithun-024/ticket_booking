@@ -1,0 +1,11 @@
+<h2>Now Showing Movies</h2>
+
+<a *ngFor="let movie of movies$ | async" [routerLink]="['/movies', movie.id]">
+  <div class="movie-card" [ngClass]="{'high-rating': movie.rating > 8}">
+    <img [src]="movie.posterUrl" [alt]="movie.title">
+    <h3>{{ movie.title }}</h3>
+    <p><strong>Genre:</strong> {{ movie.genre }}</p>
+    <p><strong>Duration:</strong> {{ movie.duration }} minutes</p>
+    <p><strong>Rating:</strong> {{ movie.rating }}/10</p>
+  </div>
+</a>

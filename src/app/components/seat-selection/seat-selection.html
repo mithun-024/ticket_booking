@@ -1,0 +1,20 @@
+<h3>Select Your Seats</h3>
+<div *ngIf="showtime$ | async as showtime">
+  <div class="seat-grid">
+    <div
+      *ngFor="let seat of showtime.availableSeats"
+      class="seat"
+      [ngClass]="{
+        'reserved': seat.isReserved,
+        'selected': isSeatSelected(seat)
+      }"
+      (click)="toggleSeatSelection(seat)"
+    >
+      {{ seat.id }}
+    </div>
+  </div>
+
+  <button (click)="bookSeats()" [disabled]="selectedSeats.length === 0">
+    Book Now
+  </button>
+</div>

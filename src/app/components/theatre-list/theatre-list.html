@@ -1,0 +1,9 @@
+<div class="theatre-list-container">
+  <h2>Theatres</h2>
+  <mat-list>
+    <mat-list-item *ngFor="let theatre of theatres$ | async">
+      <div mat-line>{{ theatre.name }}</div>
+      <div mat-line>{{ theatre.location }}</div>
+    </mat-list-item>
+  </mat-list>
+</div>

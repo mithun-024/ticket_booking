@@ -1,0 +1,22 @@
+body {
+  background-color: #fff;
+  font-family: sans-serif;
+}
+
+h1, h2, h3 {
+  color: #ff9800;
+}
+
+button {
+  background-color: #ff9800;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}

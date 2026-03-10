@@ -1,0 +1,7 @@
+<div *ngIf="booking$ | async as booking">
+  <h2>Booking Confirmation</h2>
+  <p><strong>Booking ID:</strong> {{ booking.id }}</p>
+  <p><strong>Email:</strong> {{ booking.userEmail }}</p>
+  <p><strong>Seats:</strong> {{ getSeatIds(booking.seats) }}</p>
+  <p><strong>Total Price:</strong> {{ booking.totalPrice | currency: 'INR' }}</p>
+</div>
